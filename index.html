@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#142e3b">
+    <title>Wetterblick</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+</head>
+<body>
+    <main class="card">
+        <header class="card-header">
+            <p class="eyebrow">Dein Wetter auf einen Blick</p>
+            <h1>Wetterblick</h1>
+        </header>
+
+        <form class="search" id="search-form">
+            <label class="sr-only" for="city-input">Stadt suchen</label>
+            <input
+                id="city-input"
+                name="city"
+                type="search"
+                placeholder="Stadt eingeben"
+                autocomplete="off"
+                required
+            >
+            <button type="submit" aria-label="Wetter suchen">
+                <img src="images/search.png" alt="">
+            </button>
+        </form>
+
+        <p class="message" id="message" role="status" aria-live="polite">
+            Gib einen Städtenamen ein, um das aktuelle Wetter abzurufen.
+        </p>
+
+        <section class="weather" id="weather" aria-live="polite" hidden>
+            <div class="weather-main">
+                <img class="weather-icon" id="weather-icon" src="images/clear.png" alt="">
+                <p class="temperature"><span id="temperature">--</span><span class="unit">°C</span></p>
+                <h2 class="city" id="city">--</h2>
+                <p class="description" id="description">--</p>
+            </div>
+
+            <div class="details">
+                <div class="detail">
+                    <img src="images/humidity.png" alt="">
+                    <div>
+                        <p class="detail-value"><span id="humidity">--</span><span>%</span></p>
+                        <p class="detail-label">Luftfeuchtigkeit</p>
+                    </div>
+                </div>
+                <div class="detail">
+                    <img src="images/wind.png" alt="">
+                    <div>
+                        <p class="detail-value"><span id="wind">--</span><span> km/h</span></p>
+                        <p class="detail-label">Windgeschwindigkeit</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
